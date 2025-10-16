@@ -1,46 +1,88 @@
-# Getting Started with Create React App
+# Stock Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a simple web app built with React and TypeScript that helps users track their stock investments. You can add, edit, and remove stocks, and see charts showing portfolio performance over time.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- Add, edit, and remove stocks in your portfolio
+- View interactive line and bar charts of stock prices
+- Works on both desktop and mobile
+- Clean and easy-to-use interface
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+---
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## Tech Used
 
-### `npm test`
+- React with TypeScript
+- Recharts for charting
+- Vitest and React Testing Library for tests
+- CSS for styling 
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+1. Clone the repo:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+\`\`\`bash
+git clone https://github.com/PrativaAryal/Stock-Portfolio.git
+\`\`\`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+2. Go into the project folder:
 
-### `npm run eject`
+\`\`\`bash
+cd Stock-Portfolio
+\`\`\`
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+3. Install dependencies:
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+\`\`\`bash
+npm install
+\`\`\`
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+4. Run the app:
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+\`\`\`bash
+npm start
+\`\`\`
 
-## Learn More
+Then open the URL shown in the terminal (usually \`http://localhost:5173\`).
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Running Tests
+
+To run tests:
+
+\`\`\`bash
+npm test
+\`\`\`
+
+## Project Layout
+
+\`\`\`
+src/
+ ├─ components/    # React components
+ ├─ store/         # State management
+ ├─ App.tsx        # Main app
+ ├─ main.tsx       # ReactDOM render
+ ├─ setupTests.ts  # Test setup
+\`\`\`
+
+---
+
+## How to Use
+
+1. Open the app in your browser.
+2. Add stocks to your portfolio.
+3. Check out the charts to see performance.
+4. Edit or remove stocks as needed.
+
+---
+
+## Author
+
+**Prativa Aryal** – [GitHub](https://github.com/PrativaAryal)
+
